@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 0a45dc5557d95e743b287ad96d271a9d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5822802725254837271
+    second: Player_Fire_Sheet_0
+  - first:
+      213: -95617764330216670
+    second: Player_Fire_Sheet_1
+  - first:
+      213: 6709836362000393987
+    second: Player_Fire_Sheet_2
+  - first:
+      213: 5291931110836516290
+    second: Player_Fire_Sheet_3
+  - first:
+      213: -3198366519242039311
+    second: Player_Fire_Sheet_4
+  - first:
+      213: 4338899299723265163
+    second: Player_Fire_Sheet_5
+  - first:
+      213: -273595720279341268
+    second: Player_Fire_Sheet_6
+  - first:
+      213: 104913288558692442
+    second: Player_Fire_Sheet_7
+  - first:
+      213: -6820149867055944634
+    second: Player_Fire_Sheet_8
+  - first:
+      213: -1164484019870145924
+    second: Player_Fire_Sheet_9
+  - first:
+      213: -4087162020678673370
+    second: Player_Fire_Sheet_10
+  - first:
+      213: 5123369012504497120
+    second: Player_Fire_Sheet_11
+  - first:
+      213: 6225785425703865209
+    second: Player_Fire_Sheet_12
+  - first:
+      213: 2375715158532275661
+    second: Player_Fire_Sheet_13
+  - first:
+      213: -6602196380252004054
+    second: Player_Fire_Sheet_14
+  - first:
+      213: -5850232564302244328
+    second: Player_Fire_Sheet_15
+  - first:
+      213: -2931703901360334405
+    second: Player_Fire_Sheet_16
+  - first:
+      213: 6014377279956215139
+    second: Player_Fire_Sheet_17
+  - first:
+      213: 7789429560130518235
+    second: Player_Fire_Sheet_18
+  - first:
+      213: 4393933030568464708
+    second: Player_Fire_Sheet_19
+  - first:
+      213: 4988273032640016192
+    second: Player_Fire_Sheet_20
+  - first:
+      213: -7495883570790935305
+    second: Player_Fire_Sheet_21
+  - first:
+      213: -6277738538776729530
+    second: Player_Fire_Sheet_22
+  - first:
+      213: -4860711937760749209
+    second: Player_Fire_Sheet_23
+  - first:
+      213: 707358204952029551
+    second: Player_Fire_Sheet_24
+  - first:
+      213: -132424824077379459
+    second: Player_Fire_Sheet_25
+  - first:
+      213: -3499447350457571918
+    second: Player_Fire_Sheet_26
+  - first:
+      213: -5409671628679627921
+    second: Player_Fire_Sheet_27
+  - first:
+      213: -1451961122921601490
+    second: Player_Fire_Sheet_28
+  - first:
+      213: 7934958243767381942
+    second: Player_Fire_Sheet_29
+  - first:
+      213: -4488617147139002401
+    second: Player_Fire_Sheet_30
+  - first:
+      213: 2687722389937325057
+    second: Player_Fire_Sheet_31
+  - first:
+      213: -8319267508607307415
+    second: Player_Fire_Sheet_32
+  - first:
+      213: -6308749869469067607
+    second: Player_Fire_Sheet_33
+  - first:
+      213: 5537413075243614849
+    second: Player_Fire_Sheet_34
+  - first:
+      213: 6383873929122838709
+    second: Player_Fire_Sheet_35
+  - first:
+      213: -7573494678629442650
+    second: Player_Fire_Sheet_36
+  - first:
+      213: -3705486466672672030
+    second: Player_Fire_Sheet_37
+  - first:
+      213: -4609656628094370043
+    second: Player_Fire_Sheet_38
+  - first:
+      213: 360348282455018959
+    second: Player_Fire_Sheet_39
+  - first:
+      213: 4524244969183100822
+    second: Player_Fire_Sheet_40
+  - first:
+      213: 3682843805271622399
+    second: Player_Fire_Sheet_41
+  - first:
+      213: 4684164846632403101
+    second: Player_Fire_Sheet_42
+  - first:
+      213: 739932490698585224
+    second: Player_Fire_Sheet_43
+  - first:
+      213: -6856825080226847608
+    second: Player_Fire_Sheet_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 489
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb420c95cf313fa0800000000000000
+      internalID: -5822802725254837271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 489
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22361e2662c4caef0800000000000000
+      internalID: -95617764330216670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 489
+        width: 27
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307680afe902e1d50800000000000000
+      internalID: 6709836362000393987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 489
+        width: 27
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5bf35be47b07940800000000000000
+      internalID: 5291931110836516290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 489
+        width: 27
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff531fa89e1d93d0800000000000000
+      internalID: -3198366519242039311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 489
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b844234bcedd63c30800000000000000
+      internalID: 4338899299723265163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 409
+        width: 27
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c27cea8542ef33cf0800000000000000
+      internalID: -273595720279341268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 409
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5842c0841ab47100800000000000000
+      internalID: 104913288558692442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 409
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ce333a4d5f951a0800000000000000
+      internalID: -6820149867055944634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 409
+        width: 27
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c72650124fbe6dfe0800000000000000
+      internalID: -1164484019870145924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 409
+        width: 27
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cdaf10ccb7747c0800000000000000
+      internalID: -4087162020678673370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 409
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb039bd8fcd91740800000000000000
+      internalID: 5123369012504497120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 409
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b02eaebde666650800000000000000
+      internalID: 6225785425703865209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 409
+        width: 27
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcdb3df795c38f020800000000000000
+      internalID: 2375715158532275661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 328
+        width: 35
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21a5b14f594064a0800000000000000
+      internalID: -6602196380252004054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 328
+        width: 33
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81697578a7ccfcea0800000000000000
+      internalID: -5850232564302244328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 329
+        width: 31
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb95ac4a5de7057d0800000000000000
+      internalID: -2931703901360334405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 331
+        width: 31
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36568f4454c577350800000000000000
+      internalID: 6014377279956215139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 328
+        width: 34
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdcb18e2aec991c60800000000000000
+      internalID: 7789429560130518235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 328
+        width: 32
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44193edafc26afc30800000000000000
+      internalID: 4393933030568464708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 329
+        width: 31
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f2b29e4e7e93540800000000000000
+      internalID: 4988273032640016192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 331
+        width: 32
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4d1557b9549f790800000000000000
+      internalID: -7495883570790935305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 248
+        width: 27
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 648ee635f0ef0e8a0800000000000000
+      internalID: -6277738538776729530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 248
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769154aee384b8cb0800000000000000
+      internalID: -4860711937760749209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 248
+        width: 27
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69af172a8a01d900800000000000000
+      internalID: 707358204952029551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 249
+        width: 27
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d789c69f258892ef0800000000000000
+      internalID: -132424824077379459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 251
+        width: 27
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b56bc5fc277f6fc0800000000000000
+      internalID: -3499447350457571918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 252
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6bba0db05cfce4b0800000000000000
+      internalID: -5409671628679627921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 253
+        width: 27
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26a4903d0999dbe0800000000000000
+      internalID: -1451961122921601490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 173
+        width: 27
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfef434b72ae1e60800000000000000
+      internalID: 7934958243767381942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 171
+        width: 31
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdf6d048c7a35b1c0800000000000000
+      internalID: -4488617147139002401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 169
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10404130645bc4520800000000000000
+      internalID: 2687722389937325057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 169
+        width: 39
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 961330e37460c8c80800000000000000
+      internalID: -8319267508607307415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 169
+        width: 37
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6118d3b61d278a0800000000000000
+      internalID: -6308749869469067607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 89
+        width: 31
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 182cf7c7ad7d8dc40800000000000000
+      internalID: 5537413075243614849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 89
+        width: 27
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b87e3ce383189850800000000000000
+      internalID: 6383873929122838709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 89
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab1bf347ba85e690800000000000000
+      internalID: -7573494678629442650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 9
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e245f9e0b7739cc0800000000000000
+      internalID: -3705486466672672030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 9
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ff8e148b53700c0800000000000000
+      internalID: -4609656628094370043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 9
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcd472b8ad6300500800000000000000
+      internalID: 360348282455018959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 9
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69fb10934d859ce30800000000000000
+      internalID: 4524244969183100822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 9
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff28678ade61c1330800000000000000
+      internalID: 3682843805271622399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 9
+        width: 33
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9085e83c1f710140800000000000000
+      internalID: 4684164846632403101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 9
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884fbd11ea4c44a00800000000000000
+      internalID: 739932490698585224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Fire_Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 9
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884e6162be9a7d0a0800000000000000
+      internalID: -6856825080226847608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_Fire_Sheet_0: -5822802725254837271
+      Player_Fire_Sheet_1: -95617764330216670
+      Player_Fire_Sheet_10: -4087162020678673370
+      Player_Fire_Sheet_11: 5123369012504497120
+      Player_Fire_Sheet_12: 6225785425703865209
+      Player_Fire_Sheet_13: 2375715158532275661
+      Player_Fire_Sheet_14: -6602196380252004054
+      Player_Fire_Sheet_15: -5850232564302244328
+      Player_Fire_Sheet_16: -2931703901360334405
+      Player_Fire_Sheet_17: 6014377279956215139
+      Player_Fire_Sheet_18: 7789429560130518235
+      Player_Fire_Sheet_19: 4393933030568464708
+      Player_Fire_Sheet_2: 6709836362000393987
+      Player_Fire_Sheet_20: 4988273032640016192
+      Player_Fire_Sheet_21: -7495883570790935305
+      Player_Fire_Sheet_22: -6277738538776729530
+      Player_Fire_Sheet_23: -4860711937760749209
+      Player_Fire_Sheet_24: 707358204952029551
+      Player_Fire_Sheet_25: -132424824077379459
+      Player_Fire_Sheet_26: -3499447350457571918
+      Player_Fire_Sheet_27: -5409671628679627921
+      Player_Fire_Sheet_28: -1451961122921601490
+      Player_Fire_Sheet_29: 7934958243767381942
+      Player_Fire_Sheet_3: 5291931110836516290
+      Player_Fire_Sheet_30: -4488617147139002401
+      Player_Fire_Sheet_31: 2687722389937325057
+      Player_Fire_Sheet_32: -8319267508607307415
+      Player_Fire_Sheet_33: -6308749869469067607
+      Player_Fire_Sheet_34: 5537413075243614849
+      Player_Fire_Sheet_35: 6383873929122838709
+      Player_Fire_Sheet_36: -7573494678629442650
+      Player_Fire_Sheet_37: -3705486466672672030
+      Player_Fire_Sheet_38: -4609656628094370043
+      Player_Fire_Sheet_39: 360348282455018959
+      Player_Fire_Sheet_4: -3198366519242039311
+      Player_Fire_Sheet_40: 4524244969183100822
+      Player_Fire_Sheet_41: 3682843805271622399
+      Player_Fire_Sheet_42: 4684164846632403101
+      Player_Fire_Sheet_43: 739932490698585224
+      Player_Fire_Sheet_44: -6856825080226847608
+      Player_Fire_Sheet_5: 4338899299723265163
+      Player_Fire_Sheet_6: -273595720279341268
+      Player_Fire_Sheet_7: 104913288558692442
+      Player_Fire_Sheet_8: -6820149867055944634
+      Player_Fire_Sheet_9: -1164484019870145924
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

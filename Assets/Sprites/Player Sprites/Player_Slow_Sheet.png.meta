@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 3e0f9e4bcd91e9745b903d5b904a77a1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8011984171665648726
+    second: Player_Slow_Sheet_0
+  - first:
+      213: -4340543371350635408
+    second: Player_Slow_Sheet_1
+  - first:
+      213: -6881942732996755599
+    second: Player_Slow_Sheet_2
+  - first:
+      213: -1865829796459982596
+    second: Player_Slow_Sheet_3
+  - first:
+      213: 5821819885206653290
+    second: Player_Slow_Sheet_4
+  - first:
+      213: 7759343115935051334
+    second: Player_Slow_Sheet_5
+  - first:
+      213: 7975982779834174734
+    second: Player_Slow_Sheet_6
+  - first:
+      213: -1672079040339537808
+    second: Player_Slow_Sheet_7
+  - first:
+      213: -5750137666084014240
+    second: Player_Slow_Sheet_8
+  - first:
+      213: -8720676626071489098
+    second: Player_Slow_Sheet_9
+  - first:
+      213: -2528967922872297341
+    second: Player_Slow_Sheet_10
+  - first:
+      213: 534618596057856638
+    second: Player_Slow_Sheet_11
+  - first:
+      213: 2202186696799853115
+    second: Player_Slow_Sheet_12
+  - first:
+      213: -736516554263321437
+    second: Player_Slow_Sheet_13
+  - first:
+      213: 3919102082303837412
+    second: Player_Slow_Sheet_14
+  - first:
+      213: -8703528904578209816
+    second: Player_Slow_Sheet_15
+  - first:
+      213: -8922905761573286958
+    second: Player_Slow_Sheet_16
+  - first:
+      213: 6801507849937938453
+    second: Player_Slow_Sheet_17
+  - first:
+      213: -7760769587617995538
+    second: Player_Slow_Sheet_18
+  - first:
+      213: 1370143434625726988
+    second: Player_Slow_Sheet_19
+  - first:
+      213: 4836174661640087371
+    second: Player_Slow_Sheet_20
+  - first:
+      213: -5523253691699028773
+    second: Player_Slow_Sheet_21
+  - first:
+      213: 1730166439489193117
+    second: Player_Slow_Sheet_22
+  - first:
+      213: 6099382852351597191
+    second: Player_Slow_Sheet_23
+  - first:
+      213: 3074879065759784418
+    second: Player_Slow_Sheet_24
+  - first:
+      213: -5288148557344146694
+    second: Player_Slow_Sheet_25
+  - first:
+      213: 3094517783759023076
+    second: Player_Slow_Sheet_26
+  - first:
+      213: 2816418818336617898
+    second: Player_Slow_Sheet_27
+  - first:
+      213: 1008097532948779523
+    second: Player_Slow_Sheet_28
+  - first:
+      213: 4473561391972072051
+    second: Player_Slow_Sheet_29
+  - first:
+      213: -827475513740221249
+    second: Player_Slow_Sheet_30
+  - first:
+      213: -4851404690791918057
+    second: Player_Slow_Sheet_31
+  - first:
+      213: -158416974748928350
+    second: Player_Slow_Sheet_32
+  - first:
+      213: 3797695980887115273
+    second: Player_Slow_Sheet_33
+  - first:
+      213: -645969839476578228
+    second: Player_Slow_Sheet_34
+  - first:
+      213: 4399407674721769966
+    second: Player_Slow_Sheet_35
+  - first:
+      213: 9166811002180521479
+    second: Player_Slow_Sheet_36
+  - first:
+      213: 2319775058056634637
+    second: Player_Slow_Sheet_37
+  - first:
+      213: -1340840854495158007
+    second: Player_Slow_Sheet_38
+  - first:
+      213: -257014209128879568
+    second: Player_Slow_Sheet_39
+  - first:
+      213: 206328040213585081
+    second: Player_Slow_Sheet_40
+  - first:
+      213: -4172408600074923417
+    second: Player_Slow_Sheet_41
+  - first:
+      213: -5629086704322446704
+    second: Player_Slow_Sheet_42
+  - first:
+      213: 3110521789846722216
+    second: Player_Slow_Sheet_43
+  - first:
+      213: -49897996456765731
+    second: Player_Slow_Sheet_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 489
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65cee22a729403f60800000000000000
+      internalID: 8011984171665648726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 489
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c087a0dca43c3c0800000000000000
+      internalID: -4340543371350635408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 489
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fb523eb8d6e70a0800000000000000
+      internalID: -6881942732996755599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 489
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0d9aa8fad3b16e0800000000000000
+      internalID: -1865829796459982596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 489
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a694c0c17524bc050800000000000000
+      internalID: 5821819885206653290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 489
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64e6ea30479beab60800000000000000
+      internalID: 7759343115935051334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 409
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0d06a6641260be60800000000000000
+      internalID: 7975982779834174734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 409
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0709f2cc8f49bc8e0800000000000000
+      internalID: -1672079040339537808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 409
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067f77b12486330b0800000000000000
+      internalID: -5750137666084014240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 409
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5f4fd00dee9f680800000000000000
+      internalID: -8720676626071489098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 409
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 388d6dcb21d47ecd0800000000000000
+      internalID: -2528967922872297341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 409
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ab854d7c85b6700800000000000000
+      internalID: 534618596057856638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 409
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3a98df022dbf8e10800000000000000
+      internalID: 2202186696799853115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 409
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4a0fb981e57c5f0800000000000000
+      internalID: -736516554263321437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 328
+        width: 35
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e4c63e5492736630800000000000000
+      internalID: 3919102082303837412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 328
+        width: 33
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e76546139ad63780800000000000000
+      internalID: -8703528904578209816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 329
+        width: 31
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db43254c787b2480800000000000000
+      internalID: -8922905761573286958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 331
+        width: 31
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518e4948a5fc36e50800000000000000
+      internalID: 6801507849937938453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 328
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4ef5aad253c4490800000000000000
+      internalID: -7760769587617995538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 328
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a3338c13ab30310800000000000000
+      internalID: 1370143434625726988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 329
+        width: 31
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b476dca4b3b8d1340800000000000000
+      internalID: 4836174661640087371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 331
+        width: 32
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc1ae5e7067953b0800000000000000
+      internalID: -5523253691699028773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 248
+        width: 27
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d944e0cb539c20810800000000000000
+      internalID: 1730166439489193117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 248
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78a9687636c55a450800000000000000
+      internalID: 6099382852351597191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 248
+        width: 27
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ed95e9083a2caa20800000000000000
+      internalID: 3074879065759784418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 249
+        width: 27
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afaf108a7e8bc96b0800000000000000
+      internalID: -5288148557344146694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 251
+        width: 27
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebe514678fe1fa20800000000000000
+      internalID: 3094517783759023076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 252
+        width: 27
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5fda54efde51720800000000000000
+      internalID: 2816418818336617898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 253
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3021c567d5b7dfd00800000000000000
+      internalID: 1008097532948779523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 173
+        width: 27
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ab5615268451e30800000000000000
+      internalID: 4473561391972072051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 171
+        width: 31
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb42e2787673484f0800000000000000
+      internalID: -827475513740221249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 169
+        width: 37
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7161fa733295cacb0800000000000000
+      internalID: -4851404690791918057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 169
+        width: 39
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a6b2bdc9903dcdf0800000000000000
+      internalID: -158416974748928350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 169
+        width: 37
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90684b1af5024b430800000000000000
+      internalID: 3797695980887115273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 89
+        width: 31
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c48e16e7add0907f0800000000000000
+      internalID: -645969839476578228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 89
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee91be998f5dd0d30800000000000000
+      internalID: 4399407674721769966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 89
+        width: 27
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70ecc14e90e073f70800000000000000
+      internalID: 9166811002180521479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 9
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01e646ef1f713020800000000000000
+      internalID: 2319775058056634637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 9
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9012c7fc850646de0800000000000000
+      internalID: -1340840854495158007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 9
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03a25a240f6ee6cf0800000000000000
+      internalID: -257014209128879568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 9
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc122862460dd200800000000000000
+      internalID: 206328040213585081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 9
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762dfbe0c70a816c0800000000000000
+      internalID: -4172408600074923417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 9
+        width: 33
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a7cf2777771e1b0800000000000000
+      internalID: -5629086704322446704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 9
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a61ded661bca2b20800000000000000
+      internalID: 3110521789846722216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Slow_Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 9
+        width: 27
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd6d03e590abe4ff0800000000000000
+      internalID: -49897996456765731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_Slow_Sheet_0: 8011984171665648726
+      Player_Slow_Sheet_1: -4340543371350635408
+      Player_Slow_Sheet_10: -2528967922872297341
+      Player_Slow_Sheet_11: 534618596057856638
+      Player_Slow_Sheet_12: 2202186696799853115
+      Player_Slow_Sheet_13: -736516554263321437
+      Player_Slow_Sheet_14: 3919102082303837412
+      Player_Slow_Sheet_15: -8703528904578209816
+      Player_Slow_Sheet_16: -8922905761573286958
+      Player_Slow_Sheet_17: 6801507849937938453
+      Player_Slow_Sheet_18: -7760769587617995538
+      Player_Slow_Sheet_19: 1370143434625726988
+      Player_Slow_Sheet_2: -6881942732996755599
+      Player_Slow_Sheet_20: 4836174661640087371
+      Player_Slow_Sheet_21: -5523253691699028773
+      Player_Slow_Sheet_22: 1730166439489193117
+      Player_Slow_Sheet_23: 6099382852351597191
+      Player_Slow_Sheet_24: 3074879065759784418
+      Player_Slow_Sheet_25: -5288148557344146694
+      Player_Slow_Sheet_26: 3094517783759023076
+      Player_Slow_Sheet_27: 2816418818336617898
+      Player_Slow_Sheet_28: 1008097532948779523
+      Player_Slow_Sheet_29: 4473561391972072051
+      Player_Slow_Sheet_3: -1865829796459982596
+      Player_Slow_Sheet_30: -827475513740221249
+      Player_Slow_Sheet_31: -4851404690791918057
+      Player_Slow_Sheet_32: -158416974748928350
+      Player_Slow_Sheet_33: 3797695980887115273
+      Player_Slow_Sheet_34: -645969839476578228
+      Player_Slow_Sheet_35: 4399407674721769966
+      Player_Slow_Sheet_36: 9166811002180521479
+      Player_Slow_Sheet_37: 2319775058056634637
+      Player_Slow_Sheet_38: -1340840854495158007
+      Player_Slow_Sheet_39: -257014209128879568
+      Player_Slow_Sheet_4: 5821819885206653290
+      Player_Slow_Sheet_40: 206328040213585081
+      Player_Slow_Sheet_41: -4172408600074923417
+      Player_Slow_Sheet_42: -5629086704322446704
+      Player_Slow_Sheet_43: 3110521789846722216
+      Player_Slow_Sheet_44: -49897996456765731
+      Player_Slow_Sheet_5: 7759343115935051334
+      Player_Slow_Sheet_6: 7975982779834174734
+      Player_Slow_Sheet_7: -1672079040339537808
+      Player_Slow_Sheet_8: -5750137666084014240
+      Player_Slow_Sheet_9: -8720676626071489098
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
