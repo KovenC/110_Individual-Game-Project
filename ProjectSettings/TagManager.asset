@@ -9,6 +9,7 @@ TagManager:
   - symbol
   - erase
   - eraseCover
+  - symbolCover
   layers:
   - Default
   - TransparentFX
@@ -19,7 +20,7 @@ TagManager:
   - Background
   - Foregro
   - platform
-  - 
+  - Player
   - 
   - 
   - 
