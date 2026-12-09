@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 3c503fd586e5ec24d851d94acf156cfe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4843723086815226454
+    second: Player_Original_Sheet_0
+  - first:
+      213: -2565785207649254745
+    second: Player_Original_Sheet_1
+  - first:
+      213: -4178189868731002717
+    second: Player_Original_Sheet_2
+  - first:
+      213: -490432173142116210
+    second: Player_Original_Sheet_3
+  - first:
+      213: -4590459467695440069
+    second: Player_Original_Sheet_4
+  - first:
+      213: 2317426335465991988
+    second: Player_Original_Sheet_5
+  - first:
+      213: 7110311567235434376
+    second: Player_Original_Sheet_6
+  - first:
+      213: -7652367900733806963
+    second: Player_Original_Sheet_7
+  - first:
+      213: -6684483634844180410
+    second: Player_Original_Sheet_8
+  - first:
+      213: 1864653973166878912
+    second: Player_Original_Sheet_9
+  - first:
+      213: 5686019632135175056
+    second: Player_Original_Sheet_10
+  - first:
+      213: -4662751761442835211
+    second: Player_Original_Sheet_11
+  - first:
+      213: 6671600215507758780
+    second: Player_Original_Sheet_12
+  - first:
+      213: 3863919372549058186
+    second: Player_Original_Sheet_13
+  - first:
+      213: 1280317122467927941
+    second: Player_Original_Sheet_14
+  - first:
+      213: 6616380984038983584
+    second: Player_Original_Sheet_15
+  - first:
+      213: 3244972278767421168
+    second: Player_Original_Sheet_16
+  - first:
+      213: 2197457892300082823
+    second: Player_Original_Sheet_17
+  - first:
+      213: 8747056283263331865
+    second: Player_Original_Sheet_18
+  - first:
+      213: 490619882138452768
+    second: Player_Original_Sheet_19
+  - first:
+      213: 6503671784682420707
+    second: Player_Original_Sheet_20
+  - first:
+      213: -1751378384000873182
+    second: Player_Original_Sheet_21
+  - first:
+      213: 2751525388969098782
+    second: Player_Original_Sheet_22
+  - first:
+      213: -5733322568446739733
+    second: Player_Original_Sheet_23
+  - first:
+      213: -833361779004745333
+    second: Player_Original_Sheet_24
+  - first:
+      213: 8709493642155808805
+    second: Player_Original_Sheet_25
+  - first:
+      213: 4112198739359832785
+    second: Player_Original_Sheet_26
+  - first:
+      213: 5006120530848910914
+    second: Player_Original_Sheet_27
+  - first:
+      213: 1573641487476820827
+    second: Player_Original_Sheet_28
+  - first:
+      213: 4581417603966233846
+    second: Player_Original_Sheet_29
+  - first:
+      213: 4254493546712054176
+    second: Player_Original_Sheet_30
+  - first:
+      213: -99177848083742099
+    second: Player_Original_Sheet_31
+  - first:
+      213: -3577291763325230456
+    second: Player_Original_Sheet_32
+  - first:
+      213: -870106468559722850
+    second: Player_Original_Sheet_33
+  - first:
+      213: -1577137139341701868
+    second: Player_Original_Sheet_34
+  - first:
+      213: -8368246941200277436
+    second: Player_Original_Sheet_35
+  - first:
+      213: -134113397980989458
+    second: Player_Original_Sheet_36
+  - first:
+      213: 3971721415729576906
+    second: Player_Original_Sheet_37
+  - first:
+      213: -2727788886622309529
+    second: Player_Original_Sheet_38
+  - first:
+      213: -1562892530056654502
+    second: Player_Original_Sheet_39
+  - first:
+      213: -6918214632377796815
+    second: Player_Original_Sheet_40
+  - first:
+      213: -2147410632549489547
+    second: Player_Original_Sheet_41
+  - first:
+      213: -387407416171988984
+    second: Player_Original_Sheet_42
+  - first:
+      213: -5774331301197969998
+    second: Player_Original_Sheet_43
+  - first:
+      213: 6838451716598311114
+    second: Player_Original_Sheet_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_Original_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 489
+        width: 23
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa515040483a7ccb0800000000000000
+      internalID: -4843723086815226454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 489
+        width: 23
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a24d10a2ff746cd0800000000000000
+      internalID: -2565785207649254745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 489
+        width: 23
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0172e83761406c0800000000000000
+      internalID: -4178189868731002717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 489
+        width: 23
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e88f0757982a139f0800000000000000
+      internalID: -490432173142116210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 489
+        width: 23
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f3f287f696b40c0800000000000000
+      internalID: -4590459467695440069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 489
+        width: 23
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fe59e49f6292020800000000000000
+      internalID: 2317426335465991988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 409
+        width: 22
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8874b67c2b6eca260800000000000000
+      internalID: 7110311567235434376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 409
+        width: 22
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d86e82230f35dc590800000000000000
+      internalID: -7652367900733806963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 409
+        width: 22
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640633ecc81fb33a0800000000000000
+      internalID: -6684483634844180410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 409
+        width: 22
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0f1a3c8e490e910800000000000000
+      internalID: 1864653973166878912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 409
+        width: 22
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09b7057cabcc8ee40800000000000000
+      internalID: 5686019632135175056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 409
+        width: 22
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f47f5f2af39a4fb0800000000000000
+      internalID: -4662751761442835211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 409
+        width: 22
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe62c06c09469c50800000000000000
+      internalID: 6671600215507758780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 409
+        width: 22
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e698982366f9530800000000000000
+      internalID: 3863919372549058186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 328
+        width: 32
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5871d84b3a994c110800000000000000
+      internalID: 1280317122467927941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 328
+        width: 30
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a70b4c237b12db50800000000000000
+      internalID: 6616380984038983584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 329
+        width: 28
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f60ced4815780d20800000000000000
+      internalID: 3244972278767421168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 331
+        width: 28
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ecc677f40fe7e10800000000000000
+      internalID: 2197457892300082823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 328
+        width: 31
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e62428859c36970800000000000000
+      internalID: 8747056283263331865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 328
+        width: 29
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0234b92fe280fc600800000000000000
+      internalID: 490619882138452768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 329
+        width: 28
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9f9bdb70fa14a50800000000000000
+      internalID: 6503671784682420707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 331
+        width: 29
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22d845293aad1b7e0800000000000000
+      internalID: -1751378384000873182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 248
+        width: 22
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1eb8f753c16f2620800000000000000
+      internalID: 2751525388969098782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 248
+        width: 23
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea700d10852f60b0800000000000000
+      internalID: -5733322568446739733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 248
+        width: 22
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b89d80990ed4f64f0800000000000000
+      internalID: -833361779004745333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 249
+        width: 22
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528583a92565ed870800000000000000
+      internalID: 8709493642155808805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 251
+        width: 22
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da1a5157f6711930800000000000000
+      internalID: 4112198739359832785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 252
+        width: 23
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e0a086910597540800000000000000
+      internalID: 5006120530848910914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 253
+        width: 22
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b8fd86892b6d510800000000000000
+      internalID: 1573641487476820827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 173
+        width: 25
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fce0249907749f30800000000000000
+      internalID: 4581417603966233846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 171
+        width: 31
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a9b6f6e65ffa0b30800000000000000
+      internalID: 4254493546712054176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 169
+        width: 37
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d62816bc546af9ef0800000000000000
+      internalID: -99177848083742099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 169
+        width: 39
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 882a1153818ea5ec0800000000000000
+      internalID: -3577291763325230456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 169
+        width: 37
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e966ab0e6c2cce3f0800000000000000
+      internalID: -870106468559722850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 89
+        width: 31
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d4677b022ec1ae0800000000000000
+      internalID: -1577137139341701868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 89
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 440220d6eb30edb80800000000000000
+      internalID: -8368246941200277436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 89
+        width: 22
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee7f8b93398832ef0800000000000000
+      internalID: -134113397980989458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 9
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb7f53a5936e1730800000000000000
+      internalID: 3971721415729576906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 9
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7637e96c572f42ad0800000000000000
+      internalID: -2727788886622309529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 9
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a519cd3468d7f4ae0800000000000000
+      internalID: -1562892530056654502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 9
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137363532709dff90800000000000000
+      internalID: -6918214632377796815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 9
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574adfb386dd232e0800000000000000
+      internalID: -2147410632549489547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 9
+        width: 33
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80877bfe107af9af0800000000000000
+      internalID: -387407416171988984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 9
+        width: 23
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b50da876447ddfa0800000000000000
+      internalID: -5774331301197969998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Original_Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 9
+        width: 23
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8a085ca9f07ee50800000000000000
+      internalID: 6838451716598311114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_Original_Sheet_0: -4843723086815226454
+      Player_Original_Sheet_1: -2565785207649254745
+      Player_Original_Sheet_10: 5686019632135175056
+      Player_Original_Sheet_11: -4662751761442835211
+      Player_Original_Sheet_12: 6671600215507758780
+      Player_Original_Sheet_13: 3863919372549058186
+      Player_Original_Sheet_14: 1280317122467927941
+      Player_Original_Sheet_15: 6616380984038983584
+      Player_Original_Sheet_16: 3244972278767421168
+      Player_Original_Sheet_17: 2197457892300082823
+      Player_Original_Sheet_18: 8747056283263331865
+      Player_Original_Sheet_19: 490619882138452768
+      Player_Original_Sheet_2: -4178189868731002717
+      Player_Original_Sheet_20: 6503671784682420707
+      Player_Original_Sheet_21: -1751378384000873182
+      Player_Original_Sheet_22: 2751525388969098782
+      Player_Original_Sheet_23: -5733322568446739733
+      Player_Original_Sheet_24: -833361779004745333
+      Player_Original_Sheet_25: 8709493642155808805
+      Player_Original_Sheet_26: 4112198739359832785
+      Player_Original_Sheet_27: 5006120530848910914
+      Player_Original_Sheet_28: 1573641487476820827
+      Player_Original_Sheet_29: 4581417603966233846
+      Player_Original_Sheet_3: -490432173142116210
+      Player_Original_Sheet_30: 4254493546712054176
+      Player_Original_Sheet_31: -99177848083742099
+      Player_Original_Sheet_32: -3577291763325230456
+      Player_Original_Sheet_33: -870106468559722850
+      Player_Original_Sheet_34: -1577137139341701868
+      Player_Original_Sheet_35: -8368246941200277436
+      Player_Original_Sheet_36: -134113397980989458
+      Player_Original_Sheet_37: 3971721415729576906
+      Player_Original_Sheet_38: -2727788886622309529
+      Player_Original_Sheet_39: -1562892530056654502
+      Player_Original_Sheet_4: -4590459467695440069
+      Player_Original_Sheet_40: -6918214632377796815
+      Player_Original_Sheet_41: -2147410632549489547
+      Player_Original_Sheet_42: -387407416171988984
+      Player_Original_Sheet_43: -5774331301197969998
+      Player_Original_Sheet_44: 6838451716598311114
+      Player_Original_Sheet_5: 2317426335465991988
+      Player_Original_Sheet_6: 7110311567235434376
+      Player_Original_Sheet_7: -7652367900733806963
+      Player_Original_Sheet_8: -6684483634844180410
+      Player_Original_Sheet_9: 1864653973166878912
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

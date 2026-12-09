@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="reset" size="1.000000 1.400000" />
+    <ImageTarget name="yellow" size="1.000000 1.400000" />
+    <ImageTarget name="red" size="1.000000 1.400000" />
+    <ImageTarget name="green" size="1.000000 1.400000" />
+    <ImageTarget name="blue" size="1.000000 1.400000" />
+  </Tracking>
+</QCARConfig>
