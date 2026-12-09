@@ -3,7 +3,13 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - platform
+  - Capital
+  - symbol
+  - erase
+  - eraseCover
+  - symbolCover
   layers:
   - Default
   - TransparentFX
@@ -13,8 +19,8 @@ TagManager:
   - UI
   - Background
   - Foregro
-  - 
-  - 
+  - platform
+  - Player
   - 
   - 
   - 
