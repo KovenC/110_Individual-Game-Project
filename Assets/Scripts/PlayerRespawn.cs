@@ -3,6 +3,7 @@ using UnityEngine;
 [RequireComponent(typeof(Movement2D))]
 [RequireComponent(typeof(Rigidbody2D))]
 [RequireComponent(typeof(PlayerAnimationController))]
+[RequireComponent(typeof(GameTimer))]
 
 public class PlayerRespawn : MonoBehaviour
 {
@@ -23,6 +24,10 @@ public class PlayerRespawn : MonoBehaviour
 
     private bool isDead = false;
     private bool hasWon = false;
+    private GameTimer gameTimer;
+
+    public bool IsDead => isDead;
+    public bool HasWon => hasWon || ScoreCounter.victoryAchieved;
 
     private void Awake()
     {
@@ -74,8 +79,12 @@ public class PlayerRespawn : MonoBehaviour
 
         // Stop death animation.
         playerAnimation.SetDead(false);
-
+        
+        // Finish the respawn.
         isDead = false;
+
+        // Restore the timer to its starting value.
+        gameTimer.ResetTimer();
     }
 
     public void SetCheckpoint(int checkpointNumber, Transform respawnPoint)
