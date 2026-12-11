@@ -64,13 +64,7 @@ public class DialogueDetection : MonoBehaviour
 
         TileBase tile = interactionTilemap.GetTile(targetCell);
 
-        if (tile is ScriptableTile customTile && customTile.IsInteractable)
-        {
-            inDialogue = true;
-            movementScript.SetControlsEnabled(false);
-
-            customTile.Dialogue();
-        }
+     
     }
 
     public void EndDialogue()

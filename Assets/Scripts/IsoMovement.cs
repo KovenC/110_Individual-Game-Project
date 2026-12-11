@@ -22,7 +22,7 @@ public class IsoMovement : MonoBehaviour
         if (!enabled)
         {
             movement = Vector2.zero;
-            rb.velocity = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
         }
     }
 
@@ -68,10 +68,10 @@ public class IsoMovement : MonoBehaviour
     {
         if (!controlsEnabled)
         {
-            rb.velocity = Vector2.zero;
+            rb.linearVelocity = Vector2.zero;
             return;
         }
 
-        rb.velocity = movement * moveSpeed;
+        rb.linearVelocity = movement * moveSpeed;
     }
 }

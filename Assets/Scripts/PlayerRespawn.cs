@@ -2,7 +2,6 @@ using System.Collections;
 using UnityEngine;
 [RequireComponent(typeof(Movement2D))]
 [RequireComponent(typeof(Rigidbody2D))]
-[RequireComponent(typeof(PlayerAnimationController))]
 [RequireComponent(typeof(GameTimer))]
 
 public class PlayerRespawn : MonoBehaviour
@@ -18,7 +17,6 @@ public class PlayerRespawn : MonoBehaviour
 
     private Movement2D movement;
     private Rigidbody2D rb;
-    private PlayerAnimationController playerAnimation;
 
     private Vector2 currentRespawnPosition;
 
@@ -27,13 +25,11 @@ public class PlayerRespawn : MonoBehaviour
     private GameTimer gameTimer;
 
     public bool IsDead => isDead;
-    public bool HasWon => hasWon || ScoreCounter.victoryAchieved;
 
     private void Awake()
     {
         movement = GetComponent<Movement2D>();
         rb = GetComponent<Rigidbody2D>();
-        playerAnimation = GetComponent<PlayerAnimationController>();
 
         // Save the player's original starting position.
         currentRespawnPosition = rb.position;
@@ -42,13 +38,11 @@ public class PlayerRespawn : MonoBehaviour
     public void Die()
     {
         // Prevent death after victory or multiple death events.
-        if (isDead || hasWon || ScoreCounter.victoryAchieved)
+        if (isDead || hasWon)
             return;
 
         isDead = true;
 
-        // Play death animation.
-        playerAnimation.SetDead(true);
         // Disable player movement.
         movement.SetControlsEnabled(false);
         // Stop remaining momentum.
@@ -71,14 +65,10 @@ public class PlayerRespawn : MonoBehaviour
         rb.linearVelocity = Vector2.zero;
 
         // Reset movement-related values.
-        movement.SetConveyorSpeed(0f);
         movement.isGrounded = false;
 
         // Restore player controls.
         movement.SetControlsEnabled(true);
-
-        // Stop death animation.
-        playerAnimation.SetDead(false);
         
         // Finish the respawn.
         isDead = false;
@@ -90,7 +80,7 @@ public class PlayerRespawn : MonoBehaviour
     public void SetCheckpoint(int checkpointNumber, Transform respawnPoint)
     {
         // Ignore checkpoints after victory or while dead.
-        if (hasWon || isDead || ScoreCounter.victoryAchieved)
+        if (hasWon || isDead)
             return;
 
         // Validate checkpoint number.
@@ -111,8 +101,6 @@ public class PlayerRespawn : MonoBehaviour
             hasWon = true;
 
             Debug.Log("Final checkpoint reached! Victory!");
-
-            ScoreCounter.Victory(movement, rb);
 
             return;
         }

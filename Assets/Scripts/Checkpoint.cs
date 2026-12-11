@@ -5,6 +5,7 @@ public class Checkpoint : MonoBehaviour
     [Header("Checkpoint Settings")]
     [SerializeField, Range(1, 6)]
     private int checkpointNumber = 1;
+    public bool HasWon = false;
     [SerializeField]
     private Transform respawnPoint;
     private void OnTriggerEnter2D(Collider2D other)
@@ -20,6 +21,9 @@ public class Checkpoint : MonoBehaviour
                 : (respawnPoint != null ? respawnPoint : transform);
 
             player.SetCheckpoint(checkpointNumber, targetPoint);
+
+            if (checkpointNumber == 6)
+                HasWon = true;
         }
     }
 }

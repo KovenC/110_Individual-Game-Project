@@ -123,8 +123,6 @@ public class Movement2D : MonoBehaviour
 
     #endregion
 
-    #region Custom Methods
-
     /// <summary>
     /// This method is used to update the sprite direction based on the player's movement
     /// </summary>
