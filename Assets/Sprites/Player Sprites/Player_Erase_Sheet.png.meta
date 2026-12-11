@@ -1,0 +1,1287 @@
+fileFormatVersion: 2
+guid: 88e4dd625319f1449be3908b2b08acc6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2239706818262466305
+    second: Player_Erase_Sheet_0
+  - first:
+      213: -3529458949977594495
+    second: Player_Erase_Sheet_1
+  - first:
+      213: -4718099355873299586
+    second: Player_Erase_Sheet_2
+  - first:
+      213: -6995202747179068232
+    second: Player_Erase_Sheet_3
+  - first:
+      213: 2224006294073382649
+    second: Player_Erase_Sheet_4
+  - first:
+      213: 4540168568148098234
+    second: Player_Erase_Sheet_5
+  - first:
+      213: -3732103907848335132
+    second: Player_Erase_Sheet_6
+  - first:
+      213: 4553934481578530005
+    second: Player_Erase_Sheet_7
+  - first:
+      213: -1181865534762423565
+    second: Player_Erase_Sheet_8
+  - first:
+      213: 312244771769069664
+    second: Player_Erase_Sheet_9
+  - first:
+      213: -4145349808562137363
+    second: Player_Erase_Sheet_10
+  - first:
+      213: 227599668554305606
+    second: Player_Erase_Sheet_11
+  - first:
+      213: 762370974930216394
+    second: Player_Erase_Sheet_12
+  - first:
+      213: -7007932989818370539
+    second: Player_Erase_Sheet_13
+  - first:
+      213: -3392150229540574808
+    second: Player_Erase_Sheet_14
+  - first:
+      213: -4409594721094339763
+    second: Player_Erase_Sheet_15
+  - first:
+      213: -5866303744369298343
+    second: Player_Erase_Sheet_16
+  - first:
+      213: -4313562192008547464
+    second: Player_Erase_Sheet_17
+  - first:
+      213: -2651651037735279759
+    second: Player_Erase_Sheet_18
+  - first:
+      213: -2088806568332335599
+    second: Player_Erase_Sheet_19
+  - first:
+      213: 3960453083436024969
+    second: Player_Erase_Sheet_20
+  - first:
+      213: 7281764763283318857
+    second: Player_Erase_Sheet_21
+  - first:
+      213: 5867601685278445880
+    second: Player_Erase_Sheet_22
+  - first:
+      213: -7128518170935364475
+    second: Player_Erase_Sheet_23
+  - first:
+      213: -3122430236825058754
+    second: Player_Erase_Sheet_24
+  - first:
+      213: -4668408758551657736
+    second: Player_Erase_Sheet_25
+  - first:
+      213: -3224421057760283759
+    second: Player_Erase_Sheet_26
+  - first:
+      213: 1312556752052754115
+    second: Player_Erase_Sheet_27
+  - first:
+      213: 727350793998701032
+    second: Player_Erase_Sheet_28
+  - first:
+      213: 6896548592536432578
+    second: Player_Erase_Sheet_29
+  - first:
+      213: -2208416534586915245
+    second: Player_Erase_Sheet_30
+  - first:
+      213: -7509875726576911742
+    second: Player_Erase_Sheet_31
+  - first:
+      213: -8351450748012415682
+    second: Player_Erase_Sheet_32
+  - first:
+      213: -5873937479935322174
+    second: Player_Erase_Sheet_33
+  - first:
+      213: 7049159481883207840
+    second: Player_Erase_Sheet_34
+  - first:
+      213: -8378242423300932074
+    second: Player_Erase_Sheet_35
+  - first:
+      213: 3716908407021763390
+    second: Player_Erase_Sheet_36
+  - first:
+      213: 1948368759823679222
+    second: Player_Erase_Sheet_37
+  - first:
+      213: -2375827439365848552
+    second: Player_Erase_Sheet_38
+  - first:
+      213: -775710738357992752
+    second: Player_Erase_Sheet_39
+  - first:
+      213: -136762645509837504
+    second: Player_Erase_Sheet_40
+  - first:
+      213: 2331793895629196618
+    second: Player_Erase_Sheet_41
+  - first:
+      213: 2101006600211928428
+    second: Player_Erase_Sheet_42
+  - first:
+      213: -8035094923620145119
+    second: Player_Erase_Sheet_43
+  - first:
+      213: -8827525589519144550
+    second: Player_Erase_Sheet_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 489
+        width: 23
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ffd871c79051f10800000000000000
+      internalID: 2239706818262466305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 489
+        width: 23
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185234de8c7d40fc0800000000000000
+      internalID: -3529458949977594495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 489
+        width: 23
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e733c2622a1f58eb0800000000000000
+      internalID: -4718099355873299586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 489
+        width: 23
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b41e82e92c0cee90800000000000000
+      internalID: -6995202747179068232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 489
+        width: 23
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f61a70f0f14dde10800000000000000
+      internalID: 2224006294073382649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 489
+        width: 23
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abc7cd4024be10f30800000000000000
+      internalID: 4540168568148098234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 409
+        width: 22
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e05ad3f447e43cc0800000000000000
+      internalID: -3732103907848335132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 409
+        width: 22
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d414e08843d23f30800000000000000
+      internalID: 4553934481578530005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 409
+        width: 22
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa6534de8b299fe0800000000000000
+      internalID: -1181865534762423565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 409
+        width: 22
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060b44037f0555400800000000000000
+      internalID: 312244771769069664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 409
+        width: 22
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de69be6ef42c876c0800000000000000
+      internalID: -4145349808562137363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_11
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 409
+        width: 22
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6401d2351b8982300800000000000000
+      internalID: 227599668554305606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_12
+      rect:
+        serializedVersion: 2
+        x: 405
+        y: 409
+        width: 22
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac5a8cbcc5c749a00800000000000000
+      internalID: 762370974930216394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_13
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 409
+        width: 22
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516822c4312debe90800000000000000
+      internalID: -7007932989818370539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_14
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 328
+        width: 32
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9697fa659ace0d0800000000000000
+      internalID: -3392150229540574808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_15
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 328
+        width: 30
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d43fbb5d6f8fdc2c0800000000000000
+      internalID: -4409594721094339763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_16
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 329
+        width: 28
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954f25453d3b69ea0800000000000000
+      internalID: -5866303744369298343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_17
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 331
+        width: 28
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87376c46a062324c0800000000000000
+      internalID: -4313562192008547464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_18
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 328
+        width: 31
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1732e732e61733bd0800000000000000
+      internalID: -2651651037735279759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_19
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 328
+        width: 29
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1166c0a3e711303e0800000000000000
+      internalID: -2088806568332335599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_20
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 329
+        width: 28
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9840ec3981b56f630800000000000000
+      internalID: 3960453083436024969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_21
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 331
+        width: 29
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9486575c8760e0560800000000000000
+      internalID: 7281764763283318857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_22
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 248
+        width: 22
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 831518615a8ed6150800000000000000
+      internalID: 5867601685278445880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_23
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 248
+        width: 23
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584fa76fd7a621d90800000000000000
+      internalID: -7128518170935364475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_24
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 248
+        width: 22
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e328a123e36eaa4d0800000000000000
+      internalID: -3122430236825058754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_25
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 249
+        width: 22
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f2c438e7fa763fb0800000000000000
+      internalID: -4668408758551657736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_26
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 251
+        width: 22
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 193b8e5b12e8043d0800000000000000
+      internalID: -3224421057760283759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_27
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 252
+        width: 23
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c615a96963273210800000000000000
+      internalID: 1312556752052754115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_28
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 253
+        width: 22
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e1146781b1181a00800000000000000
+      internalID: 727350793998701032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_29
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 173
+        width: 25
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cfaa5ac76675bf50800000000000000
+      internalID: 6896548592536432578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_30
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 171
+        width: 31
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35609dbccd02a51e0800000000000000
+      internalID: -2208416534586915245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_31
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 169
+        width: 37
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28afd02d0df87c790800000000000000
+      internalID: -7509875726576911742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_32
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 169
+        width: 39
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35bc85eacfa91c80800000000000000
+      internalID: -8351450748012415682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_33
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 169
+        width: 37
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c71a93cbf49b7ea0800000000000000
+      internalID: -5873937479935322174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_34
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 89
+        width: 31
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8a9b26335a3d160800000000000000
+      internalID: 7049159481883207840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_35
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 89
+        width: 27
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e3a05e7e08abb80800000000000000
+      internalID: -8378242423300932074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_36
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 89
+        width: 22
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3bf13fc08c159330800000000000000
+      internalID: 3716908407021763390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_37
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 9
+        width: 27
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fe32cc601ff90b10800000000000000
+      internalID: 1948368759823679222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_38
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 9
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81209f4188d570fd0800000000000000
+      internalID: -2375827439365848552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_39
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 9
+        width: 37
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d247bf713f1c35f0800000000000000
+      internalID: -775710738357992752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_40
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 9
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04de7d7391f1a1ef0800000000000000
+      internalID: -136762645509837504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_41
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 9
+        width: 39
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d076691323c5020800000000000000
+      internalID: 2331793895629196618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_42
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 9
+        width: 33
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c65126c0f56482d10800000000000000
+      internalID: 2101006600211928428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_43
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 9
+        width: 23
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 128a31d1dbb9d7090800000000000000
+      internalID: -8035094923620145119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Player_Erase_Sheet_44
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 9
+        width: 23
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a996a0f1f345e7580800000000000000
+      internalID: -8827525589519144550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Player_Erase_Sheet_0: 2239706818262466305
+      Player_Erase_Sheet_1: -3529458949977594495
+      Player_Erase_Sheet_10: -4145349808562137363
+      Player_Erase_Sheet_11: 227599668554305606
+      Player_Erase_Sheet_12: 762370974930216394
+      Player_Erase_Sheet_13: -7007932989818370539
+      Player_Erase_Sheet_14: -3392150229540574808
+      Player_Erase_Sheet_15: -4409594721094339763
+      Player_Erase_Sheet_16: -5866303744369298343
+      Player_Erase_Sheet_17: -4313562192008547464
+      Player_Erase_Sheet_18: -2651651037735279759
+      Player_Erase_Sheet_19: -2088806568332335599
+      Player_Erase_Sheet_2: -4718099355873299586
+      Player_Erase_Sheet_20: 3960453083436024969
+      Player_Erase_Sheet_21: 7281764763283318857
+      Player_Erase_Sheet_22: 5867601685278445880
+      Player_Erase_Sheet_23: -7128518170935364475
+      Player_Erase_Sheet_24: -3122430236825058754
+      Player_Erase_Sheet_25: -4668408758551657736
+      Player_Erase_Sheet_26: -3224421057760283759
+      Player_Erase_Sheet_27: 1312556752052754115
+      Player_Erase_Sheet_28: 727350793998701032
+      Player_Erase_Sheet_29: 6896548592536432578
+      Player_Erase_Sheet_3: -6995202747179068232
+      Player_Erase_Sheet_30: -2208416534586915245
+      Player_Erase_Sheet_31: -7509875726576911742
+      Player_Erase_Sheet_32: -8351450748012415682
+      Player_Erase_Sheet_33: -5873937479935322174
+      Player_Erase_Sheet_34: 7049159481883207840
+      Player_Erase_Sheet_35: -8378242423300932074
+      Player_Erase_Sheet_36: 3716908407021763390
+      Player_Erase_Sheet_37: 1948368759823679222
+      Player_Erase_Sheet_38: -2375827439365848552
+      Player_Erase_Sheet_39: -775710738357992752
+      Player_Erase_Sheet_4: 2224006294073382649
+      Player_Erase_Sheet_40: -136762645509837504
+      Player_Erase_Sheet_41: 2331793895629196618
+      Player_Erase_Sheet_42: 2101006600211928428
+      Player_Erase_Sheet_43: -8035094923620145119
+      Player_Erase_Sheet_44: -8827525589519144550
+      Player_Erase_Sheet_5: 4540168568148098234
+      Player_Erase_Sheet_6: -3732103907848335132
+      Player_Erase_Sheet_7: 4553934481578530005
+      Player_Erase_Sheet_8: -1181865534762423565
+      Player_Erase_Sheet_9: 312244771769069664
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
